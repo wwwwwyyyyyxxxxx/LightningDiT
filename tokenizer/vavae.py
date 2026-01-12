@@ -15,7 +15,7 @@ import numpy as np
 from PIL import Image
 from omegaconf import OmegaConf
 from torchvision import transforms
-from tokenizer.autoencoder import AutoencoderKL
+from .autoencoder import AutoencoderKL
 
 class VA_VAE:
     """Vision Foundation Model Aligned VAE Implementation"""

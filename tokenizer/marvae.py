@@ -3,7 +3,7 @@ import numpy as np
 from PIL import Image
 from omegaconf import OmegaConf
 from torchvision import transforms
-from tokenizer.autoencoder import AutoencoderKL
+from .autoencoder import AutoencoderKL
 
 class MAR_VAE:
     def __init__(self, img_size=256, horizon_flip=0.5, fp16=True):
